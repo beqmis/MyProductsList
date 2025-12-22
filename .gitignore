@@ -1,0 +1,22 @@
+# Xcode
+#
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.xcuserstate
+
+# Personal settings (User Data)
+#
+xcuserdata/
+*.xcuserdatad
+!default.xcuserdatad
+
+# Swift Package Manager
+#
+.build/
+.swiftpm/
+
+# OS X
+#
+.DS_Store

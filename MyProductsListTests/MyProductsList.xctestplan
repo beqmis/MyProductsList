@@ -1,0 +1,29 @@
+{
+  "configurations" : [
+    {
+      "id" : "D4C9585F-C8B5-4EF3-B48B-D7B33944FAB6",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:MyProductsList.xcodeproj",
+      "identifier" : "DA7D83E32ECF46CA00A5F738",
+      "name" : "MyProductsList"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:MyProductsList.xcodeproj",
+        "identifier" : "DADA72492EF4A5310094E2F7",
+        "name" : "MyProductsListTests"
+      }
+    }
+  ],
+  "version" : 1
+}

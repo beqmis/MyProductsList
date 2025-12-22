@@ -1,0 +1,25 @@
+{
+  "configurations" : [
+    {
+      "id" : "5AC9DAC6-D0A9-4143-9FE5-29EF0170F759",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:MyProductsList.xcodeproj",
+        "identifier" : "DADA72492EF4A5310094E2F7",
+        "name" : "MyProductsListTests"
+      }
+    }
+  ],
+  "version" : 1
+}
